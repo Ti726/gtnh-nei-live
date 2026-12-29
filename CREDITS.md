@@ -10,7 +10,7 @@
 
 - [ShadowTheAge/gtnh](https://github.com/ShadowTheAge/gtnh)：公共 NESQL 数据集、图集和配方计算项目。
 - [ShadowTheAge/nesql-exporter](https://github.com/ShadowTheAge/nesql-exporter)：游戏数据导出器。
-- 项目的 NESQL 读取逻辑基于 ShadowTheAge/gtnh 的 MIT 代码适配；完整源码中的 `src/lib/gtnh/LICENSE` 保留上游许可证。
+- `src/lib/gtnh/repository.ts` 基于 ShadowTheAge/gtnh 的 MIT 读取逻辑适配。上游 MIT 许可证完整保留在 `src/lib/gtnh/LICENSE`。
 - 默认网页数据从 `https://shadowtheage.github.io/gtnh/data/` 读取。上游不可用时，已缓存数据仍可查询。
 
 ## 素材权利
