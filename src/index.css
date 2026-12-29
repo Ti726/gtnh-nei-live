@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --ink-950: oklch(0.175 0.018 155);
+    --ink-900: oklch(0.215 0.019 155);
+    --ink-850: oklch(0.255 0.019 155);
+    --ink-800: oklch(0.30 0.020 155);
+    --ink-700: oklch(0.39 0.022 155);
+    --paper-100: oklch(0.94 0.025 145);
+    --paper-300: oklch(0.78 0.031 150);
+    --paper-500: oklch(0.66 0.026 155);
+    --phosphor-400: oklch(0.88 0.24 149);
+    --phosphor-700: oklch(0.59 0.15 150);
+    --warning-400: oklch(0.84 0.16 85);
+    --background: var(--ink-950);
+    --foreground: var(--paper-100);
+    --card: var(--ink-900);
+    --card-foreground: var(--paper-100);
+    --popover: var(--ink-850);
+    --popover-foreground: var(--paper-100);
+    --primary: var(--phosphor-400);
+    --primary-foreground: var(--ink-950);
+    --secondary: var(--ink-800);
+    --secondary-foreground: var(--paper-100);
+    --muted: var(--ink-800);
+    --muted-foreground: var(--paper-300);
+    --accent: var(--ink-800);
+    --accent-foreground: var(--phosphor-400);
+    --destructive: oklch(0.62 0.19 25);
+    --destructive-foreground: var(--paper-100);
+    --border: var(--ink-700);
+    --input: var(--ink-700);
+    --ring: var(--phosphor-400);
+    --radius: 0.25rem;
+    --sidebar-background: var(--ink-900);
+    --sidebar-foreground: var(--paper-100);
+    --sidebar-primary: var(--phosphor-400);
+    --sidebar-primary-foreground: var(--ink-950);
+    --sidebar-accent: var(--ink-800);
+    --sidebar-accent-foreground: var(--phosphor-400);
+    --sidebar-border: var(--ink-700);
+    --sidebar-ring: var(--phosphor-400);
+    color-scheme: dark;
+    font-family: "Aptos", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    font-synthesis: none;
+  }
+
+  * { box-sizing: border-box; border-color: var(--border); }
+  html, body, #root { margin: 0; min-height: 100%; background: var(--background); }
+  body { color: var(--foreground); font-size: 16px; line-height: 1.55; overflow: hidden; }
+  button, input { font: inherit; }
+  button, a { -webkit-tap-highlight-color: transparent; }
+  button { cursor: pointer; }
+  button:disabled { cursor: not-allowed; opacity: .48; }
+  button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid var(--phosphor-400); outline-offset: 3px; }
+  ::selection { color: var(--ink-950); background: var(--phosphor-400); }
+  ::-webkit-scrollbar { width: 8px; height: 8px; }
+  ::-webkit-scrollbar-track { background: var(--ink-950); }
+  ::-webkit-scrollbar-thumb { background: var(--ink-700); border: 2px solid var(--ink-950); }
+  code, kbd, .brand-word, .item-overline, .panel-overline, .result-count, .recipe-index, .recipe-metrics, .io-label, .statusbar, .section-label {
+    font-family: "Cascadia Code", "SFMono-Regular", "Noto Sans Mono CJK SC", ui-monospace, monospace;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+  }
+}
